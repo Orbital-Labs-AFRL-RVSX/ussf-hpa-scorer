@@ -145,10 +145,10 @@ Embedded scoring tables were extracted from the published **USSF HPA Scoring**
 chart document labeled *"as of 4 February 2026"* — all 9 age groups × male/female,
 covering every component option (2,923 scoring rows).
 
-> ⚠️ The embedded charts are sourced from a public mirror. Verify against the
-> governing **SFMAN 36-2905** release on official USSF channels before
-> operational use — the manual's scoring tables are authoritative. Asterisked
-> chart values are treated as **inclusive** minimum component values.
+The embedded charts are sourced from a public mirror. Verify them against the
+governing **SFMAN 36-2905** release on official USSF channels before operational
+use. The manual's scoring tables are authoritative, and asterisked chart values
+are treated as **inclusive** minimum component values.
 
 ## License
 
