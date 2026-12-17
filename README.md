@@ -1,6 +1,8 @@
 # USSF HPA Scorer
 
 [![npm version](https://img.shields.io/npm/v/@skorm11x/ussf-hpa-scorer)](https://www.npmjs.com/package/@skorm11x/ussf-hpa-scorer)
+[![CI](https://github.com/Orbital-Labs-AFRL-RVSX/ussf-hpa-scorer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Orbital-Labs-AFRL-RVSX/ussf-hpa-scorer/actions/workflows/ci.yml)
+[![scoring tables verified](https://github.com/Orbital-Labs-AFRL-RVSX/ussf-hpa-scorer/actions/workflows/scoring-verification.yml/badge.svg?branch=main)](https://github.com/Orbital-Labs-AFRL-RVSX/ussf-hpa-scorer/actions/workflows/scoring-verification.yml)
 [![license](https://img.shields.io/npm/l/@skorm11x/ussf-hpa-scorer)](./LICENSE)
 
 TypeScript utilities for computing **United States Space Force Human Performance
@@ -149,6 +151,31 @@ The embedded charts are sourced from a public mirror. Verify them against the
 governing **SFMAN 36-2905** release on official USSF channels before operational
 use. The manual's scoring tables are authoritative, and asterisked chart values
 are treated as **inclusive** minimum component values.
+
+## Development and releases
+
+Run the same checks used by CI locally:
+
+```bash
+npm ci
+npm run check
+npm run test:scoring
+npm run verify:tables
+```
+
+The dedicated scoring verification exercises all **2,923 chart rows**, all 126
+sex/age/component tables, component-minimum boundaries, and all ten walk
+standards. It also regenerates the embedded tables from the checked-in source
+PDF and rejects drift.
+
+Feature pull requests target the protected `dev` branch. A checked `dev` to
+`main` merge starts Release Please, which opens a reviewable version/changelog
+PR. Use a Conventional Commit PR title (`fix:`, `feat:`, or `feat!:`) to select
+the semantic-version bump. Merging the release PR creates a GitHub release and
+publishes that exact tag to npm with provenance through trusted publishing.
+
+Repository maintainers can follow the one-time setup and required-check list in
+[`.github/BRANCH_PROTECTION.md`](.github/BRANCH_PROTECTION.md).
 
 ## License
 

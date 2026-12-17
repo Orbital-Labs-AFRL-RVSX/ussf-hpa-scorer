@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "f80ca6a8c23cefde45d99b146aca4a7e58bc4b35",
+  "packages": {
+    ".": {
+      "release-type": "node",
+      "package-name": "@skorm11x/ussf-hpa-scorer",
+      "changelog-path": "CHANGELOG.md",
+      "include-component-in-tag": false,
+      "include-v-in-tag": true
+    }
+  }
+}
